@@ -2,6 +2,10 @@ Aqui tienes 2 opciones de Facturacion
 
 Ambas son funcionales al momento de subir el repositorio solo debes Poner tu API.
 
+Debes crear un archivo .env
+:Este debe tener tu OPENAI_API_KEY
+Algo asi: OPENAI_API_KEY  = ""
+
 Debes de integrar las librerias python a cada uno asi que Tenlo en cuenta
 
 
