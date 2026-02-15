@@ -1,0 +1,8 @@
+Recuerda que he quitado mis facturas.
+
+Así que al abrir el dashboard te aparecerá con errores.
+
+Una vez ejecutada la parte de Python y creada la base de datos tendrás que conectar PowerBI a ella a través de ODBC.
+
+Y volver a mapear los visuals a tus propios datos.
+

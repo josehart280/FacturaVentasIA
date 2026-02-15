@@ -1,0 +1,9 @@
+Aqui tienes 2 opciones de Facturacion
+
+Ambas son funcionales al momento de subir el repositorio solo debes Poner tu API.
+
+Debes de integrar las librerias python a cada uno asi que Tenlo en cuenta
+
+
+El codigo se Explica SOLO!!!
+Todo esta documentado
